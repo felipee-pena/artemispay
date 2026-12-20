@@ -1,0 +1,7 @@
+CREATE TABLE tb_inventory (
+    id BIGINT NOT NULL AUTO_INCREMENT,
+    sku_code VARCHAR(255) DEFAULT NULL,
+    quantity INT DEFAULT NULL,
+    order_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (id)
+);
